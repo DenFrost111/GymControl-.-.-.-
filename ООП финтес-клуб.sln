@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ООП финтес-клуб", "ООП финтес-клуб\ООП финтес-клуб.csproj", "{64B584B3-DBDA-47E6-A286-87CAAF2B9438}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64B584B3-DBDA-47E6-A286-87CAAF2B9438}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64B584B3-DBDA-47E6-A286-87CAAF2B9438}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64B584B3-DBDA-47E6-A286-87CAAF2B9438}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64B584B3-DBDA-47E6-A286-87CAAF2B9438}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56CABA4E-C16A-4256-8921-BFADFFDE3C35}
+	EndGlobalSection
+EndGlobal

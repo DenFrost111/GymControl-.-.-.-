@@ -1,0 +1,7 @@
+C:\Users\Den\Desktop\ООП финтес-клуб\ООП финтес-клуб\bin\Debug\ООП финтес-клуб.exe.config
+C:\Users\Den\Desktop\ООП финтес-клуб\ООП финтес-клуб\bin\Debug\ООП финтес-клуб.exe
+C:\Users\Den\Desktop\ООП финтес-клуб\ООП финтес-клуб\bin\Debug\ООП финтес-клуб.pdb
+C:\Users\Den\Desktop\ООП финтес-клуб\ООП финтес-клуб\obj\Debug\ООП финтес-клуб.csproj.AssemblyReference.cache
+C:\Users\Den\Desktop\ООП финтес-клуб\ООП финтес-клуб\obj\Debug\ООП финтес-клуб.csproj.CoreCompileInputs.cache
+C:\Users\Den\Desktop\ООП финтес-клуб\ООП финтес-клуб\obj\Debug\ООП финтес-клуб.exe
+C:\Users\Den\Desktop\ООП финтес-клуб\ООП финтес-клуб\obj\Debug\ООП финтес-клуб.pdb
